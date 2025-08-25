@@ -1,7 +1,4 @@
-CS3.304 – Advanced Operating Systems
-Assignment 1
-Name - Raj k jain   
-Roll No. - 2025201036
+File Reversal with Multiple Modes
 
 1. This assignment is divided into 3 parts, Q1.cpp , Q2.cpp, and README.md
 2. This assignment is built in c++ and using system calls for file manipulation.
